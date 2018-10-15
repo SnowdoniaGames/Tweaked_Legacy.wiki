@@ -1,7 +1,7 @@
 * **Actions**
   * Base
     * [recipes](https://github.com/MabinogiGaming/MC-Tweaked/wiki/Recipes)
-    * [lang](https://github.com/MabinogiGaming/MC-Tweaked/wiki/Translate)
+    * [lang](https://github.com/MabinogiGaming/MC-Tweaked/wiki/Lang)
   * JEI
     * [jei](https://github.com/MabinogiGaming/MC-Tweaked/wiki/JEI)
   * Immersive Engineering
