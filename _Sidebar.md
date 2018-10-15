@@ -8,9 +8,9 @@
     * [crusher](https://github.com/MabinogiGaming/MC-Tweaked/wiki/Crusher)
 ***
 * **Arguments**
-  * Dict
-  * IIngredient
-  * Null
-  * Recipe
-  * Stack
-  * String
+  * [Dict](https://github.com/MabinogiGaming/MC-Tweaked/wiki/Dict)
+  * [Ingredient](https://github.com/MabinogiGaming/MC-Tweaked/wiki/Ingredient)
+  * [Null](https://github.com/MabinogiGaming/MC-Tweaked/wiki/Null)
+  * [Recipe](https://github.com/MabinogiGaming/MC-Tweaked/wiki/Recipe)
+  * [Stack](https://github.com/MabinogiGaming/MC-Tweaked/wiki/Stack)
+  * [String](https://github.com/MabinogiGaming/MC-Tweaked/wiki/String)
