@@ -6,9 +6,7 @@
     * [jei](https://github.com/MabinogiGaming/MC-Tweaked/wiki/JEI)
   * Immersive Engineering
     * [crusher](https://github.com/MabinogiGaming/MC-Tweaked/wiki/Crusher)
-
 ***
-
 * **Arguments**
   * Dict
   * IIngredient
