@@ -1,1 +1,1 @@
-Welcome to the MC-Tweaked wiki!
+Welcome to the Tweaked Documentation
