@@ -8,9 +8,12 @@
     * [cokeoven](https://github.com/MabinogiGaming/MC-Tweaked/wiki/CokeOven)
     * [crusher](https://github.com/MabinogiGaming/MC-Tweaked/wiki/Crusher)
 ***
-* **Arguments**
+* **Variable Types**
+  * [All](https://github.com/MabinogiGaming/MC-Tweaked/wiki/All)
   * [Dict](https://github.com/MabinogiGaming/MC-Tweaked/wiki/Dict)
+  * [Float](https://github.com/MabinogiGaming/MC-Tweaked/wiki/Float)
   * [Ingredient](https://github.com/MabinogiGaming/MC-Tweaked/wiki/Ingredient)
+  * [Integer](https://github.com/MabinogiGaming/MC-Tweaked/wiki/Integer)
   * [Null](https://github.com/MabinogiGaming/MC-Tweaked/wiki/Null)
   * [Recipe](https://github.com/MabinogiGaming/MC-Tweaked/wiki/Recipe)
   * [Stack](https://github.com/MabinogiGaming/MC-Tweaked/wiki/Stack)
