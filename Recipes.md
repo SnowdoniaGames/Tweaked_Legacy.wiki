@@ -10,8 +10,7 @@ Disable the specific recipe that matches the provided name
 Disable all crafting recipes that match the provided output
 ***
 ### shaped
-> tweaked.recipes.shaped(
-[String](https://github.com/MabinogiGaming/MC-Tweaked/wiki/String) name, 
+> tweaked.recipes.shaped([String](https://github.com/MabinogiGaming/MC-Tweaked/wiki/String) name, 
 [Stack](https://github.com/MabinogiGaming/MC-Tweaked/wiki/Stack) output, 
 [Recipe](https://github.com/MabinogiGaming/MC-Tweaked/wiki/Recipe) input)
 
