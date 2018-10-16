@@ -1,12 +1,11 @@
-* **Actions**
-  * Base
-    * [recipes](https://github.com/MabinogiGaming/MC-Tweaked/wiki/Recipes)
-    * [lang](https://github.com/MabinogiGaming/MC-Tweaked/wiki/Lang)
-  * JEI
-    * [jei](https://github.com/MabinogiGaming/MC-Tweaked/wiki/JEI)
-  * Immersive Engineering
-    * [cokeoven](https://github.com/MabinogiGaming/MC-Tweaked/wiki/CokeOven)
-    * [crusher](https://github.com/MabinogiGaming/MC-Tweaked/wiki/Crusher)
+* **Base**
+  * [recipes](https://github.com/MabinogiGaming/MC-Tweaked/wiki/Recipes)
+  * [lang](https://github.com/MabinogiGaming/MC-Tweaked/wiki/Lang)
+* **JEI**
+  * [jei](https://github.com/MabinogiGaming/MC-Tweaked/wiki/JEI)
+* **Immersive Engineering**
+  * [cokeoven](https://github.com/MabinogiGaming/MC-Tweaked/wiki/CokeOven)
+  * [crusher](https://github.com/MabinogiGaming/MC-Tweaked/wiki/Crusher)
 ***
 * **Variable Types**
   * [All](https://github.com/MabinogiGaming/MC-Tweaked/wiki/All)
